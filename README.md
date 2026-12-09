@@ -1,5 +1,7 @@
 # PalmWeb Feedback
 
+**English** | [简体中文](./README.zh-CN.md)
+
 Issue tracker for **PalmWeb** — domain and site assets in one calm place.
 
 PalmWeb is an iPhone and iPad app that tracks domain expiry, DNS, certificates
