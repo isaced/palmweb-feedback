@@ -1,6 +1,6 @@
 # PalmWeb Feedback
 
-Issue tracker for **PalmWeb (掌中站)** — domain and site assets in one calm place.
+Issue tracker for **PalmWeb** — domain and site assets in one calm place.
 
 PalmWeb is an iPhone and iPad app that tracks domain expiry, DNS, certificates
 and email authentication for the domains and sites you own. Eleven lookups open
